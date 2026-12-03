@@ -1,8 +1,8 @@
 #![forbid(unsafe_code)]
 
-//! Vector Security Layer
+//! Evechain Security Layer
 //!
-//! This crate provides the security-facing boundary for the Vector Network.
+//! This crate provides the security-facing boundary for the Evechain network.
 //! It validates identity binding, request integrity, replay safety, policy
 //! compliance, and immutable audit emission before any state transition is
 //! allowed to reach the kernel.
