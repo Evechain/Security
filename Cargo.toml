@@ -1,11 +1,10 @@
 [package]
-name = "vector-security-layer"
+name = "evechain-security"
 version = "0.3.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
-authors = ["OpenAI"]
-description = "Security-layer boundary crate for the Vector Network protocol"
-repository = "https://example.invalid/vector-security-layer"
+description = "Supplemental request-validation and security-boundary crate for Evechain"
+repository = "https://github.com/Evechain/Security"
 readme = "README.md"
 
 [features]
@@ -28,7 +27,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
 
 [lib]
-name = "vector_security_layer"
+name = "evechain_security"
 path = "src/lib.rs"
 
 [[example]]
