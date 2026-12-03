@@ -1,6 +1,6 @@
-# Vector Security Layer
+# Evechain Security Layer
 
-This repository contains the security-layer boundary for the Vector Network. It is designed as a Rust crate that sits in front of the kernel and performs the checks that should happen before any durable state transition is allowed to proceed.
+This repository contains a standalone, supplemental request-validation boundary intended for Evechain integrations. It is not part of the `Evechain/core` Cargo workspace, and its presence does not mean these checks are wired into node consensus or the production API. Treat it as an independently buildable security component until an explicit integration layer uses and tests it.
 
 The goal is not to replace the kernel, storage engine, or consensus layer. The goal is to enforce the trust boundary:
 
@@ -70,7 +70,7 @@ cargo run --example demo
 
 ## Suggested production usage
 
-In a full Vector Network deployment, this crate should typically be used as a service boundary in front of:
+In a full Evechain deployment, this crate may be integrated as an optional service-edge component in front of:
 
 - a deterministic kernel
 - an immutable event store
