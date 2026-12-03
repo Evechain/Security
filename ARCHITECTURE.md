@@ -1,6 +1,6 @@
 # Architecture overview
 
-The Vector Security Layer is the front door of the Vector Network.
+The Evechain Security Layer is an optional request-validation boundary that can complement Evechain Core.
 
 It exists to convert an incoming request into a deterministic decision:
 
