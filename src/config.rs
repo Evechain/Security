@@ -30,7 +30,7 @@ pub struct SecurityConfig {
 impl Default for SecurityConfig {
     fn default() -> Self {
         Self {
-            service_name: "vector-security-layer".to_string(),
+            service_name: "evechain-security".to_string(),
             node_id: "local-node".to_string(),
             max_payload_bytes: 16 * 1024,
             max_clock_skew_secs: 300,
