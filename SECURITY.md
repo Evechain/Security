@@ -1,10 +1,10 @@
 # Security model
 
-This document explains the trust boundary implemented by the Vector Security Layer.
+This document explains the trust boundary implemented by the Evechain Security Layer.
 
 ## Purpose
 
-The security layer exists to ensure that requests entering the Vector Network are:
+The security layer exists to ensure that requests entering the Evechain network are:
 
 - authenticated
 - integrity-protected
