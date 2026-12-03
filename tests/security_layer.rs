@@ -1,4 +1,4 @@
-use vector_security_layer::{
+use evechain_security::{
     generate_signing_key, sign_request, verifying_key_bytes, Attestation, OperationKind, PolicyEngine,
     SecurityContext, SecurityEnvelope, SecurityEngine, SecurityRequest, Nonce, RegionId, WalletId,
 };

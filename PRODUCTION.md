@@ -1,6 +1,6 @@
 # Deployment notes
 
-This folder is a reference security boundary for the Vector Network. It is intentionally conservative, easy to inspect, and narrow in scope.
+This folder is a reference security boundary for the Evechain network. It is intentionally conservative, easy to inspect, and narrow in scope.
 
 ## What is improved here
 
